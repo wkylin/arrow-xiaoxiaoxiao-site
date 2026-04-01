@@ -1,4 +1,4 @@
-const CACHE_NAME = "arrow-pwa-8787bccf";
+const CACHE_NAME = "arrow-pwa-94a9bd76";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -7,8 +7,8 @@ const PRECACHE_URLS = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./icons/apple-touch-icon.png",
-  "./assets/index-a6x53DZ_.css",
-  "./assets/index-tIDKh_Nv.js"
+  "./assets/index-DZGv7eJF.css",
+  "./assets/index-BbNfgNyi.js"
 ];
 const NAVIGATION_FALLBACKS = [
   "./index.html",
